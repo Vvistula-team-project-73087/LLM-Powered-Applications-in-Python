@@ -148,7 +148,7 @@ The repository includes an extended implementation of the simplified chatbot cod
 Clone the repository:
 
 ```bash
-git clone https://github.com/vistula-team-project-73618/LLM-Powered-Applications-in-Python.git
+git clone https://github.com/Vvistula-team-project-73087/LLM-Powered-Applications-in-Python.git
 cd LLM-Powered-Applications-in-Python
 ```
 
