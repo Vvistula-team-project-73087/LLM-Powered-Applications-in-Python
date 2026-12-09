@@ -27,7 +27,7 @@ The presentation also discusses security, limitations, testing and responsible A
 ## Presentation Links
 
 ### GitHub Repository
-[https://github.com/vistula-team-project-73618/LLM-Powered-Applications-in-Python](https://github.com/vistula-team-project-73618/LLM-Powered-Applications-in-Python)
+https://github.com/Vvistula-team-project-73087/LLM-Powered-Applications-in-Python
 ### YouTube Recording
 [https://www.youtube.com/watch?v=Mhzcah6QbS4](https://www.youtube.com/watch?v=Mhzcah6QbS4)
 ### PowerPoint Presentation
